@@ -1,2 +1,25 @@
-# awesome-creator-nomad-tools
-Curated creator, nomad and non-US founder tools — fit notes, checked prices, free calculators
+# Awesome Creator & Nomad Tools 2026 — Curated Picks, Prices Checked
+
+A practical, no-hype list for solo creators, digital nomads and non-US founders: what each tool does, who it fits, who should skip it, and the cheapest legitimate way to start. Full comparisons, calculators and update log: https://whoawant.com/en/
+
+> Disclosure: some links are affiliate links. Your price does not change. Picks are ordered by fit, and every price carries a check date on the main site.
+
+## Start here (by job)
+- **Sell digital products / courses**: systeme.io (free plan) — https://whoawant.com/en/creator/
+- **Automate repetitive work**: Make — https://whoawant.com/en/creator/
+- **AI voice for videos**: ElevenLabs — https://whoawant.com/en/creator/
+- **Schedule social posts**: Metricool — https://whoawant.com/creator/metricool/
+- **Travel eSIM compared**: Yesim / Airalo / Saily / Drimsim / GigSky — https://whoawant.com/nomad/esim-compare/
+- **Flights & activities**: Kiwi.com / Klook — https://whoawant.com/en/nomad/
+- **Non-US founder LLC + payments**: cost calculator — https://whoawant.com/en/tools/llc-cost/
+- **eSIM data estimator**: https://whoawant.com/tools/esim-data/
+
+## Rules we use
+1. Free plan or monthly first; never buy lifetime deals from unknown brands.
+2. Check the renewal price, not just the first month.
+3. Prices and status are re-checked on a schedule; the check date is printed next to every pick.
+
+## Data
+Open price/status datasets: https://whoawant.com/data/ (CSV/JSON, cite freely with attribution).
+
+Maintained by WhoaWant — https://whoawant.com
