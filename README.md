@@ -25,3 +25,22 @@ A practical, no-hype list for solo creators, digital nomads and non-US founders:
 Open price/status datasets: https://whoawant.com/data/ (CSV/JSON, cite freely with attribution).
 
 Maintained by WhoaWant — https://whoawant.com
+
+
+## Latest verified codes & code board (checked 2026-12-19)
+
+| Service | Code | Discount | Verification |
+|---|---|---|---|
+| Saily | `WHOAWANT` | US$5 off first order | A — checkout-tested: Spain 3GB US$6.99 → US$1.99 |
+| Wanderly | `WHOAWANT` | 10% off | A — checkout-tested: Japan 5GB/7 days US$5.99 → US$5.39 |
+| Roamify | `WHOAWANT` | 5% off (promo-link attribution required) | A — checkout-tested: Japan unlimited/15 days US$34.50 → US$32.77 |
+| FastMoss | `WHOA62` | Extra 10% off | B — merchant-email confirmed, checkout test pending |
+| AdsPower | `WHOAWANT` | Share-link prefilled, discount pending verification | C — no percentage claimed |
+| Cal.com | referral slug `whoawant` | 20% off for 12 months via https://refer.cal.com/whoawant | A (link) — not a checkout code |
+| Julius AI | `CHLOE50OFF` | 50% off first month | Watchlist — usable, not a unified code; unified `WHOAWANT` application pending |
+
+- Code board (monitoring): https://whoawant.com/en/deals/
+- Saily code page: https://whoawant.com/deals/saily/
+- Machine-readable dataset: https://github.com/whoawant/verified-discount-codes (`codes.json`, incl. eSIM prices)
+
+Confirm the final amount at checkout before paying. Some links are affiliate links; your price is unaffected.
